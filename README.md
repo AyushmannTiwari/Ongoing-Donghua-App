@@ -11,7 +11,7 @@ Visit [GitHub Releases](https://github.com/AyushmannTiwari/Ongoing-Donghua-App/r
 ## Release information
 
 - [Changelog and APK verification](CHANGELOG.md)
-- Android 7.0 (API 24) or newer is the declared minimum for version 1.0.3.
+- Android 7.0 (API 24) or newer is the declared minimum for version 1.0.4.
 
 ## Installation and verification
 

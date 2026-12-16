@@ -1,5 +1,39 @@
 # Changelog
 
+## v1.0.4 (version code 104)
+
+### What's new
+
+- Redesigned logged-in Profile screen.
+- Updated official branding artwork, notification icon and Android TV banner assets.
+- Upgraded notifications with targeted delivery support, logout push-identity sync and strict preference enforcement.
+- Added automatic hybrid TV player cursor, boundary exit navigation, native hover/click forwarding and fullscreen continuity for embedded providers, plus TV Dailymotion performance mode.
+- Improved in-app APK updater recovery, package verification and responsive update dialog layout.
+
+### APK details
+
+| Item | Value |
+| --- | --- |
+| Version | 1.0.4 |
+| Version code | 104 |
+| APK | `ongoing-donghua-v1.0.4-vc104.apk` |
+| Package | `com.ongoingdonghua.app` |
+| File size | 27,367,665 bytes (26.10 MiB) |
+| Minimum Android version | Android 7.0 (API 24) |
+| Target Android API | 36 |
+
+### Security and integrity
+
+**SHA-256**
+
+```
+37402e6f53ad9d9fa5e01a3f25f285e9d96bb70ffc711484ff65501f3c302c79
+```
+
+[View VirusTotal report](https://www.virustotal.com/gui/file/37402e6f53ad9d9fa5e01a3f25f285e9d96bb70ffc711484ff65501f3c302c79)
+
+The checksum was verified against the supplied APK. Consult the VirusTotal report for current scan results; a checksum is not a malware-safety certification.
+
 ## v1.0.3 (version code 103)
 
 ### What's new
